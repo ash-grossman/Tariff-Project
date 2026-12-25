@@ -1,0 +1,2268 @@
+{
+  "as_of_date": "2026-12-24",
+  "panel_coverage": "Jan 2015 \u2013 Nov 2026 (Primary clean window: Jan 2022 \u2013 Nov 2026, G=19, N=1,121)",
+  "io_diagnostics": {
+    "corr_out_in_off": 0.528,
+    "vif_out_in_off": 1.39,
+    "corr_out_in_full": 0.593,
+    "vif_out_in_full": 1.54,
+    "gold_audit": {
+      "naics331_jan25_imports_b": 43.97,
+      "naics331_jan25_etr_pct": 0.53,
+      "naics331_may25_jan26_avg_imports_b": 11.39,
+      "naics331_gold_adj_pre_etr_pct": 1.85
+    }
+  },
+  "headline_wls": {
+    "ln_emp": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": 0.0602,
+          "se_cr1": 0.118,
+          "se_cr2": 0.1368,
+          "df_ik": 3.09,
+          "p_cr1": 0.6159,
+          "p_cr2": 0.6888,
+          "p_wcb_webb": 0.6613,
+          "p_wcb_rad": 0.6631,
+          "p_ri_fl": 0.6829,
+          "se_ri": 0.1301,
+          "mde_80_per_10pp_pct": 5.61,
+          "mde_80_per_1pp_pct": 0.56
+        },
+        "r1_in": {
+          "coef": -2.084,
+          "se_cr1": 2.0176,
+          "se_cr2": 2.1424,
+          "df_ik": 3.56,
+          "p_cr1": 0.3153,
+          "p_cr2": 0.3921,
+          "p_wcb_webb": 0.3429,
+          "p_wcb_rad": 0.3463,
+          "p_ri_fl": 0.5173,
+          "se_ri": 2.794,
+          "mde_80_per_10pp_pct": 82.97,
+          "mde_80_per_1pp_pct": 8.3
+        },
+        "r2_out": {
+          "coef": 0.1367,
+          "se_cr1": 0.1317,
+          "se_cr2": 0.1597,
+          "df_ik": 3.09,
+          "p_cr1": 0.3132,
+          "p_cr2": 0.4532,
+          "p_wcb_webb": 0.5029,
+          "p_wcb_rad": 0.5033,
+          "p_ri_fl": 0.3781,
+          "se_ri": 0.1526,
+          "mde_80_per_10pp_pct": 6.55,
+          "mde_80_per_1pp_pct": 0.66
+        },
+        "r2_in": {
+          "coef": -2.109,
+          "se_cr1": 2.5758,
+          "se_cr2": 2.7286,
+          "df_ik": 3.56,
+          "p_cr1": 0.4236,
+          "p_cr2": 0.4877,
+          "p_wcb_webb": 0.3987,
+          "p_wcb_rad": 0.3967,
+          "p_ri_fl": 0.5181,
+          "se_ri": 3.1421,
+          "mde_80_per_10pp_pct": 105.67,
+          "mde_80_per_1pp_pct": 10.57
+        }
+      }
+    },
+    "ln_ip": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": -0.4461,
+          "se_cr1": 0.2096,
+          "se_cr2": 0.2758,
+          "df_ik": 3.09,
+          "p_cr1": 0.0473,
+          "p_cr2": 0.2015,
+          "p_wcb_webb": 0.049,
+          "p_wcb_rad": 0.051,
+          "p_ri_fl": 0.021,
+          "se_ri": 0.2015,
+          "mde_80_per_10pp_pct": 11.32,
+          "mde_80_per_1pp_pct": 1.13
+        },
+        "r1_in": {
+          "coef": -1.2099,
+          "se_cr1": 4.3173,
+          "se_cr2": 4.9241,
+          "df_ik": 3.56,
+          "p_cr1": 0.7825,
+          "p_cr2": 0.8194,
+          "p_wcb_webb": 0.7878,
+          "p_wcb_rad": 0.7846,
+          "p_ri_fl": 0.7502,
+          "se_ri": 3.5432,
+          "mde_80_per_10pp_pct": 190.7,
+          "mde_80_per_1pp_pct": 19.07
+        },
+        "r2_out": {
+          "coef": -0.4967,
+          "se_cr1": 0.282,
+          "se_cr2": 0.3586,
+          "df_ik": 3.09,
+          "p_cr1": 0.0952,
+          "p_cr2": 0.2575,
+          "p_wcb_webb": 0.0884,
+          "p_wcb_rad": 0.0934,
+          "p_ri_fl": 0.0738,
+          "se_ri": 0.2821,
+          "mde_80_per_10pp_pct": 14.72,
+          "mde_80_per_1pp_pct": 1.47
+        },
+        "r2_in": {
+          "coef": 1.4341,
+          "se_cr1": 5.3694,
+          "se_cr2": 5.9542,
+          "df_ik": 3.56,
+          "p_cr1": 0.7924,
+          "p_cr2": 0.8229,
+          "p_wcb_webb": 0.806,
+          "p_wcb_rad": 0.8024,
+          "p_ri_fl": 0.806,
+          "se_ri": 5.5196,
+          "mde_80_per_10pp_pct": 230.6,
+          "mde_80_per_1pp_pct": 23.06
+        }
+      }
+    },
+    "ln_ppi": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": 0.1662,
+          "se_cr1": 0.1534,
+          "se_cr2": 0.1645,
+          "df_ik": 3.09,
+          "p_cr1": 0.2929,
+          "p_cr2": 0.3848,
+          "p_wcb_webb": 0.3997,
+          "p_wcb_rad": 0.3951,
+          "p_ri_fl": 0.2757,
+          "se_ri": 0.1531,
+          "mde_80_per_10pp_pct": 6.75,
+          "mde_80_per_1pp_pct": 0.68
+        },
+        "r1_in": {
+          "coef": 3.6728,
+          "se_cr1": 2.7252,
+          "se_cr2": 3.0016,
+          "df_ik": 3.56,
+          "p_cr1": 0.1945,
+          "p_cr2": 0.2959,
+          "p_wcb_webb": 0.3413,
+          "p_wcb_rad": 0.3525,
+          "p_ri_fl": 0.2557,
+          "se_ri": 3.2509,
+          "mde_80_per_10pp_pct": 116.25,
+          "mde_80_per_1pp_pct": 11.62
+        },
+        "r2_out": {
+          "coef": 0.2014,
+          "se_cr1": 0.256,
+          "se_cr2": 0.3058,
+          "df_ik": 3.09,
+          "p_cr1": 0.4418,
+          "p_cr2": 0.556,
+          "p_wcb_webb": 0.5567,
+          "p_wcb_rad": 0.5517,
+          "p_ri_fl": 0.4741,
+          "se_ri": 0.2631,
+          "mde_80_per_10pp_pct": 12.55,
+          "mde_80_per_1pp_pct": 1.26
+        },
+        "r2_in": {
+          "coef": -2.7421,
+          "se_cr1": 4.9555,
+          "se_cr2": 6.0405,
+          "df_ik": 3.56,
+          "p_cr1": 0.5868,
+          "p_cr2": 0.6762,
+          "p_wcb_webb": 0.6197,
+          "p_wcb_rad": 0.6141,
+          "p_ri_fl": 0.6543,
+          "se_ri": 5.5668,
+          "mde_80_per_10pp_pct": 233.94,
+          "mde_80_per_1pp_pct": 23.39
+        }
+      }
+    }
+  },
+  "unweighted_ols": {
+    "ln_emp": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": -0.1902,
+          "se_cr1": 0.2026,
+          "se_cr2": 0.2174,
+          "df_ik": 5.63,
+          "p_cr1": 0.3601,
+          "p_cr2": 0.4172,
+          "p_wcb_webb": 0.4079,
+          "p_wcb_rad": 0.4005,
+          "p_ri_fl": 0.1838,
+          "se_ri": 0.141,
+          "mde_80_per_10pp_pct": 7.38,
+          "mde_80_per_1pp_pct": 0.74
+        },
+        "r1_in": {
+          "coef": 0.4193,
+          "se_cr1": 3.9317,
+          "se_cr2": 4.0227,
+          "df_ik": 5.56,
+          "p_cr1": 0.9163,
+          "p_cr2": 0.9206,
+          "p_wcb_webb": 0.919,
+          "p_wcb_rad": 0.9142,
+          "p_ri_fl": 0.891,
+          "se_ri": 2.8252,
+          "mde_80_per_10pp_pct": 137.01,
+          "mde_80_per_1pp_pct": 13.7
+        },
+        "r2_out": {
+          "coef": -0.1691,
+          "se_cr1": 0.2559,
+          "se_cr2": 0.2725,
+          "df_ik": 5.63,
+          "p_cr1": 0.5172,
+          "p_cr2": 0.5593,
+          "p_wcb_webb": 0.5195,
+          "p_wcb_rad": 0.5203,
+          "p_ri_fl": 0.4985,
+          "se_ri": 0.2388,
+          "mde_80_per_10pp_pct": 9.26,
+          "mde_80_per_1pp_pct": 0.93
+        },
+        "r2_in": {
+          "coef": -0.332,
+          "se_cr1": 5.7675,
+          "se_cr2": 5.8651,
+          "df_ik": 5.56,
+          "p_cr1": 0.9547,
+          "p_cr2": 0.9568,
+          "p_wcb_webb": 0.9508,
+          "p_wcb_rad": 0.9472,
+          "p_ri_fl": 0.9516,
+          "se_ri": 4.8753,
+          "mde_80_per_10pp_pct": 199.75,
+          "mde_80_per_1pp_pct": 19.98
+        }
+      }
+    },
+    "ln_ip": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": -0.517,
+          "se_cr1": 0.2379,
+          "se_cr2": 0.2506,
+          "df_ik": 5.63,
+          "p_cr1": 0.0434,
+          "p_cr2": 0.0878,
+          "p_wcb_webb": 0.0644,
+          "p_wcb_rad": 0.068,
+          "p_ri_fl": 0.0044,
+          "se_ri": 0.1919,
+          "mde_80_per_10pp_pct": 8.51,
+          "mde_80_per_1pp_pct": 0.85
+        },
+        "r1_in": {
+          "coef": -1.4527,
+          "se_cr1": 4.8721,
+          "se_cr2": 4.9752,
+          "df_ik": 5.56,
+          "p_cr1": 0.769,
+          "p_cr2": 0.7809,
+          "p_wcb_webb": 0.7684,
+          "p_wcb_rad": 0.7738,
+          "p_ri_fl": 0.6761,
+          "se_ri": 3.3758,
+          "mde_80_per_10pp_pct": 169.45,
+          "mde_80_per_1pp_pct": 16.94
+        },
+        "r2_out": {
+          "coef": -0.6084,
+          "se_cr1": 0.3525,
+          "se_cr2": 0.3745,
+          "df_ik": 5.63,
+          "p_cr1": 0.1015,
+          "p_cr2": 0.1586,
+          "p_wcb_webb": 0.1658,
+          "p_wcb_rad": 0.169,
+          "p_ri_fl": 0.028,
+          "se_ri": 0.2856,
+          "mde_80_per_10pp_pct": 12.72,
+          "mde_80_per_1pp_pct": 1.27
+        },
+        "r2_in": {
+          "coef": -0.4962,
+          "se_cr1": 7.6685,
+          "se_cr2": 8.0535,
+          "df_ik": 5.56,
+          "p_cr1": 0.9491,
+          "p_cr2": 0.953,
+          "p_wcb_webb": 0.9506,
+          "p_wcb_rad": 0.9404,
+          "p_ri_fl": 0.9286,
+          "se_ri": 5.5333,
+          "mde_80_per_10pp_pct": 274.29,
+          "mde_80_per_1pp_pct": 27.43
+        }
+      }
+    },
+    "ln_ppi": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": 0.4488,
+          "se_cr1": 0.3836,
+          "se_cr2": 0.4088,
+          "df_ik": 5.63,
+          "p_cr1": 0.2573,
+          "p_cr2": 0.317,
+          "p_wcb_webb": 0.3561,
+          "p_wcb_rad": 0.3595,
+          "p_ri_fl": 0.1162,
+          "se_ri": 0.2801,
+          "mde_80_per_10pp_pct": 13.89,
+          "mde_80_per_1pp_pct": 1.39
+        },
+        "r1_in": {
+          "coef": 9.1502,
+          "se_cr1": 4.4178,
+          "se_cr2": 4.6154,
+          "df_ik": 5.56,
+          "p_cr1": 0.053,
+          "p_cr2": 0.0985,
+          "p_wcb_webb": 0.0566,
+          "p_wcb_rad": 0.057,
+          "p_ri_fl": 0.126,
+          "se_ri": 5.9799,
+          "mde_80_per_10pp_pct": 157.19,
+          "mde_80_per_1pp_pct": 15.72
+        },
+        "r2_out": {
+          "coef": -0.023,
+          "se_cr1": 0.2702,
+          "se_cr2": 0.2803,
+          "df_ik": 5.63,
+          "p_cr1": 0.9331,
+          "p_cr2": 0.9375,
+          "p_wcb_webb": 0.929,
+          "p_wcb_rad": 0.9338,
+          "p_ri_fl": 0.9222,
+          "se_ri": 0.2506,
+          "mde_80_per_10pp_pct": 9.52,
+          "mde_80_per_1pp_pct": 0.95
+        },
+        "r2_in": {
+          "coef": -0.4389,
+          "se_cr1": 4.2539,
+          "se_cr2": 4.3994,
+          "df_ik": 5.56,
+          "p_cr1": 0.919,
+          "p_cr2": 0.924,
+          "p_wcb_webb": 0.933,
+          "p_wcb_rad": 0.9278,
+          "p_ri_fl": 0.9404,
+          "se_ri": 5.392,
+          "mde_80_per_10pp_pct": 149.84,
+          "mde_80_per_1pp_pct": 14.98
+        }
+      }
+    }
+  },
+  "macro_controlled_wls": {
+    "ln_emp": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": 0.0864,
+          "se_cr1": 0.1199,
+          "se_cr2": 0.1383,
+          "df_ik": 3.13,
+          "p_cr1": 0.4807,
+          "p_cr2": 0.5749,
+          "p_wcb_webb": 0.5689,
+          "p_wcb_rad": 0.5677,
+          "p_ri_fl": 0.5493,
+          "se_ri": 0.1297,
+          "mde_80_per_10pp_pct": 5.64,
+          "mde_80_per_1pp_pct": 0.56
+        },
+        "r1_in": {
+          "coef": -2.5762,
+          "se_cr1": 2.1101,
+          "se_cr2": 2.2572,
+          "df_ik": 3.66,
+          "p_cr1": 0.2379,
+          "p_cr2": 0.3229,
+          "p_wcb_webb": 0.3055,
+          "p_wcb_rad": 0.3063,
+          "p_ri_fl": 0.4121,
+          "se_ri": 2.7971,
+          "mde_80_per_10pp_pct": 86.54,
+          "mde_80_per_1pp_pct": 8.65
+        },
+        "r2_out": {
+          "coef": 0.1843,
+          "se_cr1": 0.1245,
+          "se_cr2": 0.1485,
+          "df_ik": 3.18,
+          "p_cr1": 0.156,
+          "p_cr2": 0.2983,
+          "p_wcb_webb": 0.3847,
+          "p_wcb_rad": 0.3923,
+          "p_ri_fl": 0.2244,
+          "se_ri": 0.1513,
+          "mde_80_per_10pp_pct": 6.02,
+          "mde_80_per_1pp_pct": 0.6
+        },
+        "r2_in": {
+          "coef": -2.5625,
+          "se_cr1": 2.6115,
+          "se_cr2": 2.7372,
+          "df_ik": 3.66,
+          "p_cr1": 0.3395,
+          "p_cr2": 0.4067,
+          "p_wcb_webb": 0.3385,
+          "p_wcb_rad": 0.3391,
+          "p_ri_fl": 0.4143,
+          "se_ri": 3.0434,
+          "mde_80_per_10pp_pct": 104.85,
+          "mde_80_per_1pp_pct": 10.49
+        }
+      }
+    },
+    "ln_ip": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": -0.3835,
+          "se_cr1": 0.2033,
+          "se_cr2": 0.2676,
+          "df_ik": 3.13,
+          "p_cr1": 0.0755,
+          "p_cr2": 0.2437,
+          "p_wcb_webb": 0.044,
+          "p_wcb_rad": 0.046,
+          "p_ri_fl": 0.0388,
+          "se_ri": 0.1882,
+          "mde_80_per_10pp_pct": 10.92,
+          "mde_80_per_1pp_pct": 1.09
+        },
+        "r1_in": {
+          "coef": -1.7403,
+          "se_cr1": 4.0231,
+          "se_cr2": 4.6633,
+          "df_ik": 3.66,
+          "p_cr1": 0.6705,
+          "p_cr2": 0.7296,
+          "p_wcb_webb": 0.6823,
+          "p_wcb_rad": 0.6821,
+          "p_ri_fl": 0.6341,
+          "se_ri": 3.4728,
+          "mde_80_per_10pp_pct": 178.8,
+          "mde_80_per_1pp_pct": 17.88
+        },
+        "r2_out": {
+          "coef": -0.4121,
+          "se_cr1": 0.2728,
+          "se_cr2": 0.3461,
+          "df_ik": 3.18,
+          "p_cr1": 0.1482,
+          "p_cr2": 0.315,
+          "p_wcb_webb": 0.1062,
+          "p_wcb_rad": 0.1064,
+          "p_ri_fl": 0.1136,
+          "se_ri": 0.2625,
+          "mde_80_per_10pp_pct": 14.03,
+          "mde_80_per_1pp_pct": 1.4
+        },
+        "r2_in": {
+          "coef": 0.3282,
+          "se_cr1": 5.0977,
+          "se_cr2": 5.6598,
+          "df_ik": 3.66,
+          "p_cr1": 0.9494,
+          "p_cr2": 0.9568,
+          "p_wcb_webb": 0.9534,
+          "p_wcb_rad": 0.9502,
+          "p_ri_fl": 0.958,
+          "se_ri": 5.2692,
+          "mde_80_per_10pp_pct": 216.81,
+          "mde_80_per_1pp_pct": 21.68
+        }
+      }
+    },
+    "ln_ppi": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": 0.1338,
+          "se_cr1": 0.1308,
+          "se_cr2": 0.1507,
+          "df_ik": 3.13,
+          "p_cr1": 0.3196,
+          "p_cr2": 0.4374,
+          "p_wcb_webb": 0.4801,
+          "p_wcb_rad": 0.4803,
+          "p_ri_fl": 0.2661,
+          "se_ri": 0.1202,
+          "mde_80_per_10pp_pct": 6.15,
+          "mde_80_per_1pp_pct": 0.61
+        },
+        "r1_in": {
+          "coef": 1.6624,
+          "se_cr1": 2.7097,
+          "se_cr2": 3.1123,
+          "df_ik": 3.66,
+          "p_cr1": 0.5472,
+          "p_cr2": 0.624,
+          "p_wcb_webb": 0.5913,
+          "p_wcb_rad": 0.5847,
+          "p_ri_fl": 0.5069,
+          "se_ri": 2.4755,
+          "mde_80_per_10pp_pct": 119.33,
+          "mde_80_per_1pp_pct": 11.93
+        },
+        "r2_out": {
+          "coef": 0.2615,
+          "se_cr1": 0.2667,
+          "se_cr2": 0.3098,
+          "df_ik": 3.18,
+          "p_cr1": 0.3398,
+          "p_cr2": 0.4574,
+          "p_wcb_webb": 0.4765,
+          "p_wcb_rad": 0.4653,
+          "p_ri_fl": 0.3849,
+          "se_ri": 0.2863,
+          "mde_80_per_10pp_pct": 12.56,
+          "mde_80_per_1pp_pct": 1.26
+        },
+        "r2_in": {
+          "coef": -2.1049,
+          "se_cr1": 4.9216,
+          "se_cr2": 5.8979,
+          "df_ik": 3.66,
+          "p_cr1": 0.674,
+          "p_cr2": 0.7408,
+          "p_wcb_webb": 0.6955,
+          "p_wcb_rad": 0.6995,
+          "p_ri_fl": 0.7534,
+          "se_ri": 6.0059,
+          "mde_80_per_10pp_pct": 225.93,
+          "mde_80_per_1pp_pct": 22.59
+        }
+      }
+    }
+  },
+  "ppml_emp_levels": {
+    "r1_out": {
+      "coef": 0.0606,
+      "se_cl": 0.1183,
+      "p_cl": 0.6081
+    },
+    "r1_in": {
+      "coef": -2.1171,
+      "se_cl": 2.0293,
+      "p_cl": 0.2968
+    },
+    "r2_out": {
+      "coef": 0.1378,
+      "se_cl": 0.1314,
+      "p_cl": 0.294
+    },
+    "r2_in": {
+      "coef": -2.1327,
+      "se_cl": 2.5892,
+      "p_cl": 0.4101
+    }
+  },
+  "detrended_2015_2026_emp": {
+    "G": 19,
+    "N": 2299,
+    "params": {
+      "r1_out": {
+        "coef": 0.1336,
+        "se_cr1": 0.0821,
+        "se_cr2": 0.1109,
+        "df_ik": 3.09,
+        "p_cr1": 0.121,
+        "p_cr2": 0.3121,
+        "p_wcb_webb": 0.4737,
+        "p_wcb_rad": 0.4865,
+        "p_ri_fl": 0.2422,
+        "se_ri": 0.1101,
+        "mde_80_per_10pp_pct": 4.55,
+        "mde_80_per_1pp_pct": 0.45
+      },
+      "r1_in": {
+        "coef": -2.4218,
+        "se_cr1": 1.3572,
+        "se_cr2": 1.6104,
+        "df_ik": 3.56,
+        "p_cr1": 0.0912,
+        "p_cr2": 0.2156,
+        "p_wcb_webb": 0.1124,
+        "p_wcb_rad": 0.1106,
+        "p_ri_fl": 0.3269,
+        "se_ri": 2.3211,
+        "mde_80_per_10pp_pct": 62.37,
+        "mde_80_per_1pp_pct": 6.24
+      },
+      "r2_out": {
+        "coef": 0.2501,
+        "se_cr1": 0.1042,
+        "se_cr2": 0.1436,
+        "df_ik": 3.09,
+        "p_cr1": 0.0274,
+        "p_cr2": 0.1772,
+        "p_wcb_webb": 0.3401,
+        "p_wcb_rad": 0.3623,
+        "p_ri_fl": 0.082,
+        "se_ri": 0.1458,
+        "mde_80_per_10pp_pct": 5.89,
+        "mde_80_per_1pp_pct": 0.59
+      },
+      "r2_in": {
+        "coef": -2.5493,
+        "se_cr1": 1.9044,
+        "se_cr2": 2.2637,
+        "df_ik": 3.56,
+        "p_cr1": 0.1973,
+        "p_cr2": 0.3303,
+        "p_wcb_webb": 0.1728,
+        "p_wcb_rad": 0.1726,
+        "p_ri_fl": 0.3319,
+        "se_ri": 2.6306,
+        "mde_80_per_10pp_pct": 87.67,
+        "mde_80_per_1pp_pct": 8.77
+      }
+    },
+    "step1_slopes_annual_pct": {
+      "311": 1.98,
+      "313": -2.97,
+      "314": -1.67,
+      "315": -4.93,
+      "321": 1.41,
+      "322": -0.06,
+      "323": -2.36,
+      "324": -0.2,
+      "325": 1.78,
+      "326": 1.06,
+      "327": 0.89,
+      "331": -0.05,
+      "332": 0.4,
+      "333": 0.65,
+      "334": 0.71,
+      "335": 1.45,
+      "336": 1.53,
+      "337": -0.73,
+      "339": 1.1
+    }
+  },
+  "detrended_2015_2026_ppi": {
+    "G": 19,
+    "N": 2299,
+    "params": {
+      "r1_out": {
+        "coef": -0.0396,
+        "se_cr1": 0.1963,
+        "se_cr2": 0.2047,
+        "df_ik": 3.09,
+        "p_cr1": 0.8425,
+        "p_cr2": 0.8587,
+        "p_wcb_webb": 0.8492,
+        "p_wcb_rad": 0.8452,
+        "p_ri_fl": 0.851,
+        "se_ri": 0.2168,
+        "mde_80_per_10pp_pct": 8.4,
+        "mde_80_per_1pp_pct": 0.84
+      },
+      "r1_in": {
+        "coef": 5.9419,
+        "se_cr1": 2.7305,
+        "se_cr2": 2.8568,
+        "df_ik": 3.56,
+        "p_cr1": 0.0431,
+        "p_cr2": 0.1147,
+        "p_wcb_webb": 0.0796,
+        "p_wcb_rad": 0.0848,
+        "p_ri_fl": 0.215,
+        "se_ri": 4.8244,
+        "mde_80_per_10pp_pct": 110.64,
+        "mde_80_per_1pp_pct": 11.06
+      },
+      "r2_out": {
+        "coef": -0.1085,
+        "se_cr1": 0.283,
+        "se_cr2": 0.3069,
+        "df_ik": 3.09,
+        "p_cr1": 0.706,
+        "p_cr2": 0.7465,
+        "p_wcb_webb": 0.8204,
+        "p_wcb_rad": 0.8304,
+        "p_ri_fl": 0.7419,
+        "se_ri": 0.31,
+        "mde_80_per_10pp_pct": 12.59,
+        "mde_80_per_1pp_pct": 1.26
+      },
+      "r2_in": {
+        "coef": 1.0123,
+        "se_cr1": 2.9312,
+        "se_cr2": 3.1861,
+        "df_ik": 3.56,
+        "p_cr1": 0.7338,
+        "p_cr2": 0.7685,
+        "p_wcb_webb": 0.7421,
+        "p_wcb_rad": 0.7443,
+        "p_ri_fl": 0.8942,
+        "se_ri": 6.6575,
+        "mde_80_per_10pp_pct": 123.39,
+        "mde_80_per_1pp_pct": 12.34
+      }
+    },
+    "step1_slopes_annual_pct": {
+      "311": -0.61,
+      "313": -0.2,
+      "314": -1.73,
+      "315": -2.23,
+      "321": 1.51,
+      "322": -0.06,
+      "323": 0.6,
+      "324": 3.46,
+      "325": -0.26,
+      "326": 0.2,
+      "327": 0.74,
+      "331": 2.46,
+      "332": 1.19,
+      "333": 0.02,
+      "334": -2.51,
+      "335": 0.77,
+      "336": -2.01,
+      "337": 0.23,
+      "339": -1.58
+    }
+  },
+  "naive_2015_2026_unweighted_emp": {
+    "G": 19,
+    "N": 2717,
+    "params": {
+      "r1_out": {
+        "coef": -0.4798,
+        "se_cr1": 0.4386,
+        "se_cr2": 0.4682,
+        "df_ik": 5.63,
+        "p_cr1": 0.2884,
+        "p_cr2": 0.3475,
+        "p_wcb_webb": null,
+        "p_wcb_rad": null,
+        "p_ri_fl": null,
+        "se_ri": null,
+        "mde_80_per_10pp_pct": 15.9,
+        "mde_80_per_1pp_pct": 1.59
+      },
+      "r1_in": {
+        "coef": 3.1731,
+        "se_cr1": 8.9677,
+        "se_cr2": 9.2547,
+        "df_ik": 5.56,
+        "p_cr1": 0.7276,
+        "p_cr2": 0.7443,
+        "p_wcb_webb": null,
+        "p_wcb_rad": null,
+        "p_ri_fl": null,
+        "se_ri": null,
+        "mde_80_per_10pp_pct": 315.2,
+        "mde_80_per_1pp_pct": 31.52
+      },
+      "r2_out": {
+        "coef": -0.4586,
+        "se_cr1": 0.4853,
+        "se_cr2": 0.5165,
+        "df_ik": 5.63,
+        "p_cr1": 0.3572,
+        "p_cr2": 0.4109,
+        "p_wcb_webb": null,
+        "p_wcb_rad": null,
+        "p_ri_fl": null,
+        "se_ri": null,
+        "mde_80_per_10pp_pct": 17.54,
+        "mde_80_per_1pp_pct": 1.75
+      },
+      "r2_in": {
+        "coef": 2.4218,
+        "se_cr1": 10.7069,
+        "se_cr2": 11.0077,
+        "df_ik": 5.56,
+        "p_cr1": 0.8236,
+        "p_cr2": 0.8337,
+        "p_wcb_webb": null,
+        "p_wcb_rad": null,
+        "p_ri_fl": null,
+        "se_ri": null,
+        "mde_80_per_10pp_pct": 374.9,
+        "mde_80_per_1pp_pct": 37.49
+      }
+    }
+  },
+  "full_matrix_input_rob": {
+    "ln_emp": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": 0.0149,
+          "se_cr1": 0.1128,
+          "se_cr2": 0.1497,
+          "df_ik": 2.29,
+          "p_cr1": 0.8965,
+          "p_cr2": 0.9288,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 7.26,
+          "mde_80_per_1pp_pct": 0.73
+        },
+        "r1_in": {
+          "coef": -0.3522,
+          "se_cr1": 1.0518,
+          "se_cr2": 1.3289,
+          "df_ik": 2.98,
+          "p_cr1": 0.7416,
+          "p_cr2": 0.8083,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 55.49,
+          "mde_80_per_1pp_pct": 5.55
+        },
+        "r2_out": {
+          "coef": 0.0602,
+          "se_cr1": 0.1426,
+          "se_cr2": 0.2125,
+          "df_ik": 2.29,
+          "p_cr1": 0.6779,
+          "p_cr2": 0.8004,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 10.3,
+          "mde_80_per_1pp_pct": 1.03
+        },
+        "r2_in": {
+          "coef": 0.2705,
+          "se_cr1": 1.2056,
+          "se_cr2": 1.6269,
+          "df_ik": 2.98,
+          "p_cr1": 0.825,
+          "p_cr2": 0.8786,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 67.94,
+          "mde_80_per_1pp_pct": 6.79
+        }
+      }
+    },
+    "ln_ip": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": -0.597,
+          "se_cr1": 0.2683,
+          "se_cr2": 0.445,
+          "df_ik": 2.29,
+          "p_cr1": 0.0391,
+          "p_cr2": 0.2972,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 21.56,
+          "mde_80_per_1pp_pct": 2.16
+        },
+        "r1_in": {
+          "coef": 2.3459,
+          "se_cr1": 1.9584,
+          "se_cr2": 3.0208,
+          "df_ik": 2.98,
+          "p_cr1": 0.2465,
+          "p_cr2": 0.4944,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 126.15,
+          "mde_80_per_1pp_pct": 12.61
+        },
+        "r2_out": {
+          "coef": -0.6514,
+          "se_cr1": 0.3531,
+          "se_cr2": 0.5711,
+          "df_ik": 2.29,
+          "p_cr1": 0.0816,
+          "p_cr2": 0.3591,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 27.67,
+          "mde_80_per_1pp_pct": 2.77
+        },
+        "r2_in": {
+          "coef": 4.0505,
+          "se_cr1": 2.2337,
+          "se_cr2": 3.5738,
+          "df_ik": 2.98,
+          "p_cr1": 0.0865,
+          "p_cr2": 0.34,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 149.24,
+          "mde_80_per_1pp_pct": 14.92
+        }
+      }
+    },
+    "ln_ppi": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": 0.3128,
+          "se_cr1": 0.1412,
+          "se_cr2": 0.1531,
+          "df_ik": 2.29,
+          "p_cr1": 0.0398,
+          "p_cr2": 0.1612,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 7.42,
+          "mde_80_per_1pp_pct": 0.74
+        },
+        "r1_in": {
+          "coef": -0.7454,
+          "se_cr1": 1.1756,
+          "se_cr2": 1.3488,
+          "df_ik": 2.98,
+          "p_cr1": 0.534,
+          "p_cr2": 0.6193,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 56.33,
+          "mde_80_per_1pp_pct": 5.63
+        },
+        "r2_out": {
+          "coef": 0.1791,
+          "se_cr1": 0.2381,
+          "se_cr2": 0.2913,
+          "df_ik": 2.29,
+          "p_cr1": 0.4618,
+          "p_cr2": 0.5943,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 14.12,
+          "mde_80_per_1pp_pct": 1.41
+        },
+        "r2_in": {
+          "coef": -1.2275,
+          "se_cr1": 2.2664,
+          "se_cr2": 3.0249,
+          "df_ik": 2.98,
+          "p_cr1": 0.5947,
+          "p_cr2": 0.7123,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 126.32,
+          "mde_80_per_1pp_pct": 12.63
+        }
+      }
+    }
+  },
+  "gold_adj_rob": {
+    "ln_emp": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": 0.0624,
+          "se_cr1": 0.1177,
+          "se_cr2": 0.1371,
+          "df_ik": 2.98,
+          "p_cr1": 0.6026,
+          "p_cr2": 0.6803,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 5.72,
+          "mde_80_per_1pp_pct": 0.57
+        },
+        "r1_in": {
+          "coef": -2.1232,
+          "se_cr1": 2.0389,
+          "se_cr2": 2.1695,
+          "df_ik": 3.51,
+          "p_cr1": 0.3115,
+          "p_cr2": 0.3903,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 84.43,
+          "mde_80_per_1pp_pct": 8.44
+        },
+        "r2_out": {
+          "coef": 0.1372,
+          "se_cr1": 0.1328,
+          "se_cr2": 0.1626,
+          "df_ik": 2.98,
+          "p_cr1": 0.3153,
+          "p_cr2": 0.4612,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 6.79,
+          "mde_80_per_1pp_pct": 0.68
+        },
+        "r2_in": {
+          "coef": -2.1382,
+          "se_cr1": 2.6109,
+          "se_cr2": 2.7794,
+          "df_ik": 3.51,
+          "p_cr1": 0.4235,
+          "p_cr2": 0.4902,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 108.17,
+          "mde_80_per_1pp_pct": 10.82
+        }
+      }
+    },
+    "ln_ip": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": -0.4523,
+          "se_cr1": 0.2157,
+          "se_cr2": 0.2897,
+          "df_ik": 2.98,
+          "p_cr1": 0.0504,
+          "p_cr2": 0.217,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 12.09,
+          "mde_80_per_1pp_pct": 1.21
+        },
+        "r1_in": {
+          "coef": -1.0524,
+          "se_cr1": 4.3936,
+          "se_cr2": 5.0725,
+          "df_ik": 3.51,
+          "p_cr1": 0.8134,
+          "p_cr2": 0.8471,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 197.41,
+          "mde_80_per_1pp_pct": 19.74
+        },
+        "r2_out": {
+          "coef": -0.5074,
+          "se_cr1": 0.2888,
+          "se_cr2": 0.3756,
+          "df_ik": 2.98,
+          "p_cr1": 0.096,
+          "p_cr2": 0.2702,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 15.68,
+          "mde_80_per_1pp_pct": 1.57
+        },
+        "r2_in": {
+          "coef": 1.6607,
+          "se_cr1": 5.4207,
+          "se_cr2": 6.0827,
+          "df_ik": 3.51,
+          "p_cr1": 0.7628,
+          "p_cr2": 0.8001,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 236.73,
+          "mde_80_per_1pp_pct": 23.67
+        }
+      }
+    },
+    "ln_ppi": {
+      "G": 19,
+      "N": 1121,
+      "params": {
+        "r1_out": {
+          "coef": 0.1737,
+          "se_cr1": 0.1522,
+          "se_cr2": 0.1626,
+          "df_ik": 2.98,
+          "p_cr1": 0.2687,
+          "p_cr2": 0.3642,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 6.79,
+          "mde_80_per_1pp_pct": 0.68
+        },
+        "r1_in": {
+          "coef": 3.544,
+          "se_cr1": 2.731,
+          "se_cr2": 3.0238,
+          "df_ik": 3.51,
+          "p_cr1": 0.2108,
+          "p_cr2": 0.3145,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 117.68,
+          "mde_80_per_1pp_pct": 11.77
+        },
+        "r2_out": {
+          "coef": 0.1861,
+          "se_cr1": 0.256,
+          "se_cr2": 0.3139,
+          "df_ik": 2.98,
+          "p_cr1": 0.4768,
+          "p_cr2": 0.5953,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 13.1,
+          "mde_80_per_1pp_pct": 1.31
+        },
+        "r2_in": {
+          "coef": -2.5692,
+          "se_cr1": 4.9241,
+          "se_cr2": 6.0591,
+          "df_ik": 3.51,
+          "p_cr1": 0.6082,
+          "p_cr2": 0.6962,
+          "p_wcb_webb": null,
+          "p_wcb_rad": null,
+          "p_ri_fl": null,
+          "se_ri": null,
+          "mde_80_per_10pp_pct": 235.81,
+          "mde_80_per_1pp_pct": 23.58
+        }
+      }
+    }
+  },
+  "corden_erp_rob": {
+    "ln_emp": {
+      "r1_erp": 0.0249,
+      "p_cr2_r1": 0.6532,
+      "r2_erp": 0.0567,
+      "p_cr2_r2": 0.3636
+    },
+    "ln_ip": {
+      "r1_erp": -0.1723,
+      "p_cr2_r1": 0.1648,
+      "r2_erp": -0.1602,
+      "p_cr2_r2": 0.3506
+    },
+    "ln_ppi": {
+      "r1_erp": 0.0906,
+      "p_cr2_r1": 0.3745,
+      "r2_erp": -0.0178,
+      "p_cr2_r2": 0.9181
+    }
+  },
+  "statutory_232_vs_ieepa": {
+    "ln_emp": {
+      "r1_232": {
+        "coef": 0.056,
+        "se_cr2": 0.1299,
+        "p_cr2": 0.6886,
+        "p_wcb": 0.6612
+      },
+      "r1_ieepa": {
+        "coef": -0.0634,
+        "se_cr2": 0.1891,
+        "p_cr2": 0.7473,
+        "p_wcb": 0.7292
+      },
+      "r2_232": {
+        "coef": 0.1331,
+        "se_cr2": 0.1226,
+        "p_cr2": 0.3377,
+        "p_wcb": 0.3098
+      },
+      "r2_ieepa": {
+        "coef": -0.0739,
+        "se_cr2": 0.2046,
+        "p_cr2": 0.7286,
+        "p_wcb": 0.6949
+      },
+      "r1_in": {
+        "coef": -1.7831,
+        "se_cr2": 2.0597,
+        "p_cr2": 0.4355,
+        "p_wcb": 0.3901
+      },
+      "r2_in": {
+        "coef": -1.2116,
+        "se_cr2": 2.5587,
+        "p_cr2": 0.6603,
+        "p_wcb": 0.5775
+      }
+    },
+    "ln_ip": {
+      "r1_232": {
+        "coef": -0.5196,
+        "se_cr2": 0.1387,
+        "p_cr2": 0.0204,
+        "p_wcb": 0.05
+      },
+      "r1_ieepa": {
+        "coef": -1.0435,
+        "se_cr2": 0.2167,
+        "p_cr2": 0.002,
+        "p_wcb": 0.0047
+      },
+      "r2_232": {
+        "coef": -0.5882,
+        "se_cr2": 0.2307,
+        "p_cr2": 0.0623,
+        "p_wcb": 0.134
+      },
+      "r2_ieepa": {
+        "coef": -1.2639,
+        "se_cr2": 0.3278,
+        "p_cr2": 0.0062,
+        "p_wcb": 0.0073
+      },
+      "r1_in": {
+        "coef": 1.9266,
+        "se_cr2": 2.359,
+        "p_cr2": 0.46,
+        "p_wcb": 0.4161
+      },
+      "r2_in": {
+        "coef": 4.9974,
+        "se_cr2": 5.1033,
+        "p_cr2": 0.3825,
+        "p_wcb": 0.4415
+      }
+    },
+    "ln_ppi": {
+      "r1_232": {
+        "coef": 0.174,
+        "se_cr2": 0.2047,
+        "p_cr2": 0.4437,
+        "p_wcb": 0.5272
+      },
+      "r1_ieepa": {
+        "coef": 0.3294,
+        "se_cr2": 0.238,
+        "p_cr2": 0.2095,
+        "p_wcb": 0.2114
+      },
+      "r2_232": {
+        "coef": 0.265,
+        "se_cr2": 0.3421,
+        "p_cr2": 0.481,
+        "p_wcb": 0.4978
+      },
+      "r2_ieepa": {
+        "coef": 0.2465,
+        "se_cr2": 0.5228,
+        "p_cr2": 0.6516,
+        "p_wcb": 0.6502
+      },
+      "r1_in": {
+        "coef": 0.5241,
+        "se_cr2": 2.6938,
+        "p_cr2": 0.8552,
+        "p_wcb": 0.8236
+      },
+      "r2_in": {
+        "coef": -2.1891,
+        "se_cr2": 6.7747,
+        "p_cr2": 0.7627,
+        "p_wcb": 0.7663
+      }
+    }
+  },
+  "rambachan_roth_bounds": {
+    "ln_emp": {
+      "max_pre_step_out": 0.0252,
+      "max_pre_step_in": 1.0156,
+      "rambachan_roth_mbar_out_k6": 0.0,
+      "rambachan_roth_mbar_in_k6": 0.0
+    },
+    "ln_ip": {
+      "max_pre_step_out": 0.0949,
+      "max_pre_step_in": 3.8019,
+      "rambachan_roth_mbar_out_k6": 0.0,
+      "rambachan_roth_mbar_in_k6": 0.0
+    },
+    "ln_ppi": {
+      "max_pre_step_out": 0.0488,
+      "max_pre_step_in": 0.8241,
+      "rambachan_roth_mbar_out_k6": 0.0,
+      "rambachan_roth_mbar_in_k6": 0.0
+    }
+  },
+  "placebos_symmetric": {
+    "ln_emp": [
+      {
+        "placebo_date": "2022-02-01",
+        "b_out": -0.0292,
+        "se_cr2_out": 0.0285,
+        "p_cr2_out": 0.3795,
+        "b_in": 1.7374,
+        "se_cr2_in": 0.8622,
+        "p_cr2_in": 0.1229,
+        "N": 456
+      },
+      {
+        "placebo_date": "2023-02-01",
+        "b_out": -0.0337,
+        "se_cr2_out": 0.0674,
+        "p_cr2_out": 0.6506,
+        "b_in": 2.2443,
+        "se_cr2_in": 2.169,
+        "p_cr2_in": 0.366,
+        "N": 456
+      },
+      {
+        "placebo_date": "2024-02-01",
+        "b_out": 0.0097,
+        "se_cr2_out": 0.0714,
+        "p_cr2_out": 0.9,
+        "b_in": -0.9956,
+        "se_cr2_in": 1.5334,
+        "p_cr2_in": 0.5557,
+        "N": 456
+      }
+    ],
+    "ln_ip": [
+      {
+        "placebo_date": "2022-02-01",
+        "b_out": -0.1517,
+        "se_cr2_out": 0.2078,
+        "p_cr2_out": 0.5166,
+        "b_in": 5.8036,
+        "se_cr2_in": 7.2128,
+        "p_cr2_in": 0.4713,
+        "N": 456
+      },
+      {
+        "placebo_date": "2023-02-01",
+        "b_out": -0.3772,
+        "se_cr2_out": 0.1732,
+        "p_cr2_out": 0.1149,
+        "b_in": 3.8781,
+        "se_cr2_in": 5.7078,
+        "p_cr2_in": 0.5385,
+        "N": 456
+      },
+      {
+        "placebo_date": "2024-02-01",
+        "b_out": -0.1644,
+        "se_cr2_out": 0.1077,
+        "p_cr2_out": 0.2219,
+        "b_in": -3.6882,
+        "se_cr2_in": 1.7496,
+        "p_cr2_in": 0.1113,
+        "N": 456
+      }
+    ],
+    "ln_ppi": [
+      {
+        "placebo_date": "2022-02-01",
+        "b_out": 0.1459,
+        "se_cr2_out": 0.3028,
+        "p_cr2_out": 0.6621,
+        "b_in": -1.6162,
+        "se_cr2_in": 5.3592,
+        "p_cr2_in": 0.7798,
+        "N": 456
+      },
+      {
+        "placebo_date": "2023-02-01",
+        "b_out": 0.042,
+        "se_cr2_out": 0.1549,
+        "p_cr2_out": 0.8033,
+        "b_in": 7.7793,
+        "se_cr2_in": 3.4916,
+        "p_cr2_in": 0.0982,
+        "N": 456
+      },
+      {
+        "placebo_date": "2024-02-01",
+        "b_out": -0.0129,
+        "se_cr2_out": 0.0844,
+        "p_cr2_out": 0.888,
+        "b_in": 2.8968,
+        "se_cr2_in": 1.823,
+        "p_cr2_in": 0.196,
+        "N": 456
+      }
+    ]
+  },
+  "loo_dfbeta": {
+    "ln_emp": [
+      {
+        "naics": "311",
+        "name": "Food Manufacturing",
+        "b_r1_out_loo": 0.1261,
+        "dfbeta_out": -0.0659,
+        "b_r1_in_loo": -0.9266,
+        "dfbeta_in": -1.1574
+      },
+      {
+        "naics": "313",
+        "name": "Textile Mills",
+        "b_r1_out_loo": 0.0763,
+        "dfbeta_out": -0.0161,
+        "b_r1_in_loo": -2.5434,
+        "dfbeta_in": 0.4594
+      },
+      {
+        "naics": "314",
+        "name": "Textile Product Mills",
+        "b_r1_out_loo": 0.0958,
+        "dfbeta_out": -0.0356,
+        "b_r1_in_loo": -2.7598,
+        "dfbeta_in": 0.6758
+      },
+      {
+        "naics": "315",
+        "name": "Apparel",
+        "b_r1_out_loo": 0.0655,
+        "dfbeta_out": -0.0053,
+        "b_r1_in_loo": -2.0123,
+        "dfbeta_in": -0.0717
+      },
+      {
+        "naics": "321",
+        "name": "Wood Products",
+        "b_r1_out_loo": 0.0446,
+        "dfbeta_out": 0.0156,
+        "b_r1_in_loo": -2.1963,
+        "dfbeta_in": 0.1123
+      },
+      {
+        "naics": "322",
+        "name": "Paper",
+        "b_r1_out_loo": 0.0607,
+        "dfbeta_out": -0.0005,
+        "b_r1_in_loo": -2.072,
+        "dfbeta_in": -0.012
+      },
+      {
+        "naics": "323",
+        "name": "Printing & Related Support",
+        "b_r1_out_loo": 0.0089,
+        "dfbeta_out": 0.0513,
+        "b_r1_in_loo": -1.3718,
+        "dfbeta_in": -0.7122
+      },
+      {
+        "naics": "324",
+        "name": "Petroleum & Coal Products",
+        "b_r1_out_loo": 0.0662,
+        "dfbeta_out": -0.006,
+        "b_r1_in_loo": -2.027,
+        "dfbeta_in": -0.057
+      },
+      {
+        "naics": "325",
+        "name": "Chemicals",
+        "b_r1_out_loo": 0.0841,
+        "dfbeta_out": -0.0239,
+        "b_r1_in_loo": -1.8039,
+        "dfbeta_in": -0.2801
+      },
+      {
+        "naics": "326",
+        "name": "Plastics & Rubber Products",
+        "b_r1_out_loo": 0.0744,
+        "dfbeta_out": -0.0142,
+        "b_r1_in_loo": -2.2425,
+        "dfbeta_in": 0.1585
+      },
+      {
+        "naics": "327",
+        "name": "Nonmetallic Mineral Products",
+        "b_r1_out_loo": 0.0563,
+        "dfbeta_out": 0.0039,
+        "b_r1_in_loo": -1.9618,
+        "dfbeta_in": -0.1222
+      },
+      {
+        "naics": "331",
+        "name": "Primary Metals",
+        "b_r1_out_loo": 0.0675,
+        "dfbeta_out": -0.0073,
+        "b_r1_in_loo": -2.2964,
+        "dfbeta_in": 0.2124
+      },
+      {
+        "naics": "332",
+        "name": "Fabricated Metal Products",
+        "b_r1_out_loo": -0.0791,
+        "dfbeta_out": 0.1393,
+        "b_r1_in_loo": -0.773,
+        "dfbeta_in": -1.311
+      },
+      {
+        "naics": "333",
+        "name": "Machinery",
+        "b_r1_out_loo": 0.0494,
+        "dfbeta_out": 0.0108,
+        "b_r1_in_loo": -1.6239,
+        "dfbeta_in": -0.4601
+      },
+      {
+        "naics": "334",
+        "name": "Computer & Electronic",
+        "b_r1_out_loo": -0.01,
+        "dfbeta_out": 0.0702,
+        "b_r1_in_loo": -2.7015,
+        "dfbeta_in": 0.6175
+      },
+      {
+        "naics": "335",
+        "name": "Electrical Equipment",
+        "b_r1_out_loo": 0.0717,
+        "dfbeta_out": -0.0115,
+        "b_r1_in_loo": -2.7797,
+        "dfbeta_in": 0.6957
+      },
+      {
+        "naics": "336",
+        "name": "Transportation Equipment",
+        "b_r1_out_loo": 0.069,
+        "dfbeta_out": -0.0088,
+        "b_r1_in_loo": -2.8518,
+        "dfbeta_in": 0.7678
+      },
+      {
+        "naics": "337",
+        "name": "Furniture & Related Products",
+        "b_r1_out_loo": 0.058,
+        "dfbeta_out": 0.0022,
+        "b_r1_in_loo": -1.3934,
+        "dfbeta_in": -0.6906
+      },
+      {
+        "naics": "339",
+        "name": "Miscellaneous Manufacturing",
+        "b_r1_out_loo": 0.0662,
+        "dfbeta_out": -0.006,
+        "b_r1_in_loo": -2.2049,
+        "dfbeta_in": 0.1209
+      }
+    ],
+    "ln_ip": [
+      {
+        "naics": "311",
+        "name": "Food Manufacturing",
+        "b_r1_out_loo": -0.4411,
+        "dfbeta_out": -0.005,
+        "b_r1_in_loo": -1.1218,
+        "dfbeta_in": -0.0881
+      },
+      {
+        "naics": "313",
+        "name": "Textile Mills",
+        "b_r1_out_loo": -0.4348,
+        "dfbeta_out": -0.0113,
+        "b_r1_in_loo": -1.5335,
+        "dfbeta_in": 0.3236
+      },
+      {
+        "naics": "314",
+        "name": "Textile Product Mills",
+        "b_r1_out_loo": -0.4253,
+        "dfbeta_out": -0.0208,
+        "b_r1_in_loo": -1.6063,
+        "dfbeta_in": 0.3964
+      },
+      {
+        "naics": "315",
+        "name": "Apparel",
+        "b_r1_out_loo": -0.4416,
+        "dfbeta_out": -0.0045,
+        "b_r1_in_loo": -1.1488,
+        "dfbeta_in": -0.0611
+      },
+      {
+        "naics": "321",
+        "name": "Wood Products",
+        "b_r1_out_loo": -0.4635,
+        "dfbeta_out": 0.0174,
+        "b_r1_in_loo": -1.3345,
+        "dfbeta_in": 0.1246
+      },
+      {
+        "naics": "322",
+        "name": "Paper",
+        "b_r1_out_loo": -0.4434,
+        "dfbeta_out": -0.0027,
+        "b_r1_in_loo": -1.1473,
+        "dfbeta_in": -0.0626
+      },
+      {
+        "naics": "323",
+        "name": "Printing & Related Support",
+        "b_r1_out_loo": -0.5476,
+        "dfbeta_out": 0.1015,
+        "b_r1_in_loo": 0.1983,
+        "dfbeta_in": -1.4082
+      },
+      {
+        "naics": "324",
+        "name": "Petroleum & Coal Products",
+        "b_r1_out_loo": -0.4556,
+        "dfbeta_out": 0.0095,
+        "b_r1_in_loo": -1.3001,
+        "dfbeta_in": 0.0902
+      },
+      {
+        "naics": "325",
+        "name": "Chemicals",
+        "b_r1_out_loo": -0.3936,
+        "dfbeta_out": -0.0525,
+        "b_r1_in_loo": -0.5932,
+        "dfbeta_in": -0.6167
+      },
+      {
+        "naics": "326",
+        "name": "Plastics & Rubber Products",
+        "b_r1_out_loo": -0.4299,
+        "dfbeta_out": -0.0162,
+        "b_r1_in_loo": -1.3918,
+        "dfbeta_in": 0.1819
+      },
+      {
+        "naics": "327",
+        "name": "Nonmetallic Mineral Products",
+        "b_r1_out_loo": -0.4064,
+        "dfbeta_out": -0.0397,
+        "b_r1_in_loo": -2.451,
+        "dfbeta_in": 1.2411
+      },
+      {
+        "naics": "331",
+        "name": "Primary Metals",
+        "b_r1_out_loo": -0.4571,
+        "dfbeta_out": 0.011,
+        "b_r1_in_loo": -0.8924,
+        "dfbeta_in": -0.3175
+      },
+      {
+        "naics": "332",
+        "name": "Fabricated Metal Products",
+        "b_r1_out_loo": -0.8315,
+        "dfbeta_out": 0.3854,
+        "b_r1_in_loo": 2.4171,
+        "dfbeta_in": -3.627
+      },
+      {
+        "naics": "333",
+        "name": "Machinery",
+        "b_r1_out_loo": -0.5067,
+        "dfbeta_out": 0.0606,
+        "b_r1_in_loo": 1.3565,
+        "dfbeta_in": -2.5664
+      },
+      {
+        "naics": "334",
+        "name": "Computer & Electronic",
+        "b_r1_out_loo": -0.3633,
+        "dfbeta_out": -0.0828,
+        "b_r1_in_loo": -0.4808,
+        "dfbeta_in": -0.7291
+      },
+      {
+        "naics": "335",
+        "name": "Electrical Equipment",
+        "b_r1_out_loo": -0.4348,
+        "dfbeta_out": -0.0113,
+        "b_r1_in_loo": -1.899,
+        "dfbeta_in": 0.6891
+      },
+      {
+        "naics": "336",
+        "name": "Transportation Equipment",
+        "b_r1_out_loo": -0.4055,
+        "dfbeta_out": -0.0406,
+        "b_r1_in_loo": -4.7431,
+        "dfbeta_in": 3.5332
+      },
+      {
+        "naics": "337",
+        "name": "Furniture & Related Products",
+        "b_r1_out_loo": -0.4505,
+        "dfbeta_out": 0.0044,
+        "b_r1_in_loo": 0.136,
+        "dfbeta_in": -1.3459
+      },
+      {
+        "naics": "339",
+        "name": "Miscellaneous Manufacturing",
+        "b_r1_out_loo": -0.3853,
+        "dfbeta_out": -0.0608,
+        "b_r1_in_loo": -2.4367,
+        "dfbeta_in": 1.2268
+      }
+    ],
+    "ln_ppi": [
+      {
+        "naics": "311",
+        "name": "Food Manufacturing",
+        "b_r1_out_loo": 0.1973,
+        "dfbeta_out": -0.0311,
+        "b_r1_in_loo": 4.2184,
+        "dfbeta_in": -0.5456
+      },
+      {
+        "naics": "313",
+        "name": "Textile Mills",
+        "b_r1_out_loo": 0.1729,
+        "dfbeta_out": -0.0067,
+        "b_r1_in_loo": 3.4828,
+        "dfbeta_in": 0.19
+      },
+      {
+        "naics": "314",
+        "name": "Textile Product Mills",
+        "b_r1_out_loo": 0.1707,
+        "dfbeta_out": -0.0045,
+        "b_r1_in_loo": 3.5877,
+        "dfbeta_in": 0.0851
+      },
+      {
+        "naics": "315",
+        "name": "Apparel",
+        "b_r1_out_loo": 0.1655,
+        "dfbeta_out": 0.0007,
+        "b_r1_in_loo": 3.6631,
+        "dfbeta_in": 0.0097
+      },
+      {
+        "naics": "321",
+        "name": "Wood Products",
+        "b_r1_out_loo": 0.1222,
+        "dfbeta_out": 0.044,
+        "b_r1_in_loo": 3.3562,
+        "dfbeta_in": 0.3166
+      },
+      {
+        "naics": "322",
+        "name": "Paper",
+        "b_r1_out_loo": 0.1668,
+        "dfbeta_out": -0.0006,
+        "b_r1_in_loo": 3.685,
+        "dfbeta_in": -0.0122
+      },
+      {
+        "naics": "323",
+        "name": "Printing & Related Support",
+        "b_r1_out_loo": 0.2294,
+        "dfbeta_out": -0.0632,
+        "b_r1_in_loo": 2.7956,
+        "dfbeta_in": 0.8772
+      },
+      {
+        "naics": "324",
+        "name": "Petroleum & Coal Products",
+        "b_r1_out_loo": 0.1062,
+        "dfbeta_out": 0.06,
+        "b_r1_in_loo": 3.1006,
+        "dfbeta_in": 0.5722
+      },
+      {
+        "naics": "325",
+        "name": "Chemicals",
+        "b_r1_out_loo": 0.1232,
+        "dfbeta_out": 0.043,
+        "b_r1_in_loo": 3.1672,
+        "dfbeta_in": 0.5056
+      },
+      {
+        "naics": "326",
+        "name": "Plastics & Rubber Products",
+        "b_r1_out_loo": 0.1813,
+        "dfbeta_out": -0.0151,
+        "b_r1_in_loo": 3.5043,
+        "dfbeta_in": 0.1685
+      },
+      {
+        "naics": "327",
+        "name": "Nonmetallic Mineral Products",
+        "b_r1_out_loo": 0.1267,
+        "dfbeta_out": 0.0395,
+        "b_r1_in_loo": 4.9069,
+        "dfbeta_in": -1.2341
+      },
+      {
+        "naics": "331",
+        "name": "Primary Metals",
+        "b_r1_out_loo": 0.1931,
+        "dfbeta_out": -0.0269,
+        "b_r1_in_loo": 2.8926,
+        "dfbeta_in": 0.7802
+      },
+      {
+        "naics": "332",
+        "name": "Fabricated Metal Products",
+        "b_r1_out_loo": 0.0638,
+        "dfbeta_out": 0.1024,
+        "b_r1_in_loo": 4.6369,
+        "dfbeta_in": -0.9641
+      },
+      {
+        "naics": "333",
+        "name": "Machinery",
+        "b_r1_out_loo": 0.2139,
+        "dfbeta_out": -0.0477,
+        "b_r1_in_loo": 1.6519,
+        "dfbeta_in": 2.0209
+      },
+      {
+        "naics": "334",
+        "name": "Computer & Electronic",
+        "b_r1_out_loo": 0.2715,
+        "dfbeta_out": -0.1053,
+        "b_r1_in_loo": 4.5995,
+        "dfbeta_in": -0.9267
+      },
+      {
+        "naics": "335",
+        "name": "Electrical Equipment",
+        "b_r1_out_loo": 0.1701,
+        "dfbeta_out": -0.0039,
+        "b_r1_in_loo": 3.4384,
+        "dfbeta_in": 0.2344
+      },
+      {
+        "naics": "336",
+        "name": "Transportation Equipment",
+        "b_r1_out_loo": 0.145,
+        "dfbeta_out": 0.0212,
+        "b_r1_in_loo": 5.5166,
+        "dfbeta_in": -1.8438
+      },
+      {
+        "naics": "337",
+        "name": "Furniture & Related Products",
+        "b_r1_out_loo": 0.1659,
+        "dfbeta_out": 0.0003,
+        "b_r1_in_loo": 3.7773,
+        "dfbeta_in": -0.1045
+      },
+      {
+        "naics": "339",
+        "name": "Miscellaneous Manufacturing",
+        "b_r1_out_loo": 0.146,
+        "dfbeta_out": 0.0202,
+        "b_r1_in_loo": 4.0807,
+        "dfbeta_in": -0.4079
+      }
+    ]
+  },
+  "power_curves_mc": {
+    "ln_emp": [
+      {
+        "effect_per_10pp_pct": 0.0,
+        "power_pct": 11.6
+      },
+      {
+        "effect_per_10pp_pct": 1.0,
+        "power_pct": 18.2
+      },
+      {
+        "effect_per_10pp_pct": 2.0,
+        "power_pct": 38.0
+      },
+      {
+        "effect_per_10pp_pct": 3.0,
+        "power_pct": 63.2
+      },
+      {
+        "effect_per_10pp_pct": 4.0,
+        "power_pct": 87.6
+      },
+      {
+        "effect_per_10pp_pct": 5.0,
+        "power_pct": 99.0
+      },
+      {
+        "effect_per_10pp_pct": 7.5,
+        "power_pct": 100.0
+      },
+      {
+        "effect_per_10pp_pct": 10.0,
+        "power_pct": 100.0
+      }
+    ],
+    "ln_ip": [
+      {
+        "effect_per_10pp_pct": 0.0,
+        "power_pct": 4.2
+      },
+      {
+        "effect_per_10pp_pct": 1.0,
+        "power_pct": 8.0
+      },
+      {
+        "effect_per_10pp_pct": 2.0,
+        "power_pct": 15.4
+      },
+      {
+        "effect_per_10pp_pct": 3.0,
+        "power_pct": 32.6
+      },
+      {
+        "effect_per_10pp_pct": 4.0,
+        "power_pct": 45.0
+      },
+      {
+        "effect_per_10pp_pct": 5.0,
+        "power_pct": 64.0
+      },
+      {
+        "effect_per_10pp_pct": 7.5,
+        "power_pct": 93.4
+      },
+      {
+        "effect_per_10pp_pct": 10.0,
+        "power_pct": 99.4
+      }
+    ],
+    "ln_ppi": [
+      {
+        "effect_per_10pp_pct": 0.0,
+        "power_pct": 10.0
+      },
+      {
+        "effect_per_10pp_pct": 1.0,
+        "power_pct": 16.2
+      },
+      {
+        "effect_per_10pp_pct": 2.0,
+        "power_pct": 25.4
+      },
+      {
+        "effect_per_10pp_pct": 3.0,
+        "power_pct": 41.4
+      },
+      {
+        "effect_per_10pp_pct": 4.0,
+        "power_pct": 60.4
+      },
+      {
+        "effect_per_10pp_pct": 5.0,
+        "power_pct": 82.2
+      },
+      {
+        "effect_per_10pp_pct": 7.5,
+        "power_pct": 99.8
+      },
+      {
+        "effect_per_10pp_pct": 10.0,
+        "power_pct": 100.0
+      }
+    ]
+  },
+  "rent_decomp_naics331": {
+    "emp_jan25_k": 363.9,
+    "emp_nov26_k": 375.5,
+    "jobs_gained": 11600.0,
+    "emp_chg_pct": 3.19,
+    "ip_chg_pct": 5.96,
+    "ppi_chg_pct": 42.69,
+    "gross_output_2024_b": 302.1,
+    "est_downstream_cost_per_job_conservative_k": 3646.0
+  },
+  "sector_scorecard": [
+    {
+      "naics": "311",
+      "name": "Food Manufacturing",
+      "sec232": 0,
+      "dtau_out_pp": 6.62,
+      "dtau_in_off_pp": 0.28,
+      "emp_24_k": 1771.4,
+      "emp_chg_r1_pct": 0.04,
+      "emp_chg_total_pct": -0.55,
+      "ip_chg_total_pct": 0.39,
+      "ppi_chg_total_pct": 3.19
+    },
+    {
+      "naics": "313",
+      "name": "Textile Mills",
+      "sec232": 0,
+      "dtau_out_pp": 11.75,
+      "dtau_in_off_pp": 0.23,
+      "emp_24_k": 85.6,
+      "emp_chg_r1_pct": -4.43,
+      "emp_chg_total_pct": -6.71,
+      "ip_chg_total_pct": -5.39,
+      "ppi_chg_total_pct": 8.61
+    },
+    {
+      "naics": "314",
+      "name": "Textile Product Mills",
+      "sec232": 0,
+      "dtau_out_pp": 18.81,
+      "dtau_in_off_pp": 0.23,
+      "emp_24_k": 97.9,
+      "emp_chg_r1_pct": -0.63,
+      "emp_chg_total_pct": -0.95,
+      "ip_chg_total_pct": -5.39,
+      "ppi_chg_total_pct": 7.37
+    },
+    {
+      "naics": "315",
+      "name": "Apparel",
+      "sec232": 0,
+      "dtau_out_pp": 13.75,
+      "dtau_in_off_pp": 0.6,
+      "emp_24_k": 83.7,
+      "emp_chg_r1_pct": -9.78,
+      "emp_chg_total_pct": -14.55,
+      "ip_chg_total_pct": -11.44,
+      "ppi_chg_total_pct": 4.32
+    },
+    {
+      "naics": "321",
+      "name": "Wood Products",
+      "sec232": 0,
+      "dtau_out_pp": 5.44,
+      "dtau_in_off_pp": 0.27,
+      "emp_24_k": 414.8,
+      "emp_chg_r1_pct": -4.16,
+      "emp_chg_total_pct": -3.3,
+      "ip_chg_total_pct": 4.77,
+      "ppi_chg_total_pct": 3.84
+    },
+    {
+      "naics": "322",
+      "name": "Paper",
+      "sec232": 0,
+      "dtau_out_pp": 7.35,
+      "dtau_in_off_pp": 0.31,
+      "emp_24_k": 354.4,
+      "emp_chg_r1_pct": 0.34,
+      "emp_chg_total_pct": -0.34,
+      "ip_chg_total_pct": -2.14,
+      "ppi_chg_total_pct": 11.31
+    },
+    {
+      "naics": "323",
+      "name": "Printing & Related Support",
+      "sec232": 0,
+      "dtau_out_pp": 4.88,
+      "dtau_in_off_pp": 0.48,
+      "emp_24_k": 355.3,
+      "emp_chg_r1_pct": -2.29,
+      "emp_chg_total_pct": -4.04,
+      "ip_chg_total_pct": -2.63,
+      "ppi_chg_total_pct": 11.78
+    },
+    {
+      "naics": "324",
+      "name": "Petroleum & Coal Products",
+      "sec232": 0,
+      "dtau_out_pp": -0.03,
+      "dtau_in_off_pp": 0.04,
+      "emp_24_k": 110.3,
+      "emp_chg_r1_pct": -1.36,
+      "emp_chg_total_pct": 0.0,
+      "ip_chg_total_pct": -1.56,
+      "ppi_chg_total_pct": 54.42
+    },
+    {
+      "naics": "325",
+      "name": "Chemicals",
+      "sec232": 0,
+      "dtau_out_pp": 2.85,
+      "dtau_in_off_pp": 0.14,
+      "emp_24_k": 896.6,
+      "emp_chg_r1_pct": 0.02,
+      "emp_chg_total_pct": 1.03,
+      "ip_chg_total_pct": 0.88,
+      "ppi_chg_total_pct": 7.27
+    },
+    {
+      "naics": "326",
+      "name": "Plastics & Rubber Products",
+      "sec232": 0,
+      "dtau_out_pp": 12.04,
+      "dtau_in_off_pp": 0.48,
+      "emp_24_k": 721.4,
+      "emp_chg_r1_pct": -1.88,
+      "emp_chg_total_pct": -1.58,
+      "ip_chg_total_pct": 0.11,
+      "ppi_chg_total_pct": 7.47
+    },
+    {
+      "naics": "327",
+      "name": "Nonmetallic Mineral Products",
+      "sec232": 0,
+      "dtau_out_pp": 11.2,
+      "dtau_in_off_pp": 0.15,
+      "emp_24_k": 418.2,
+      "emp_chg_r1_pct": 0.55,
+      "emp_chg_total_pct": 1.27,
+      "ip_chg_total_pct": 0.75,
+      "ppi_chg_total_pct": 5.55
+    },
+    {
+      "naics": "331",
+      "name": "Primary Metals",
+      "sec232": 1,
+      "dtau_out_pp": 11.85,
+      "dtau_in_off_pp": 0.16,
+      "emp_24_k": 369.6,
+      "emp_chg_r1_pct": 0.05,
+      "emp_chg_total_pct": 3.19,
+      "ip_chg_total_pct": 5.96,
+      "ppi_chg_total_pct": 42.69
+    },
+    {
+      "naics": "332",
+      "name": "Fabricated Metal Products",
+      "sec232": 1,
+      "dtau_out_pp": 21.82,
+      "dtau_in_off_pp": 0.6,
+      "emp_24_k": 1441.5,
+      "emp_chg_r1_pct": 0.47,
+      "emp_chg_total_pct": 2.57,
+      "ip_chg_total_pct": 4.44,
+      "ppi_chg_total_pct": 13.82
+    },
+    {
+      "naics": "333",
+      "name": "Machinery",
+      "sec232": 0,
+      "dtau_out_pp": 12.89,
+      "dtau_in_off_pp": 0.99,
+      "emp_24_k": 1112.8,
+      "emp_chg_r1_pct": -1.08,
+      "emp_chg_total_pct": 0.78,
+      "ip_chg_total_pct": 6.68,
+      "ppi_chg_total_pct": 7.9
+    },
+    {
+      "naics": "334",
+      "name": "Computer & Electronic",
+      "sec232": 0,
+      "dtau_out_pp": 2.94,
+      "dtau_in_off_pp": 0.16,
+      "emp_24_k": 1026.1,
+      "emp_chg_r1_pct": -1.97,
+      "emp_chg_total_pct": 0.32,
+      "ip_chg_total_pct": 8.4,
+      "ppi_chg_total_pct": 22.88
+    },
+    {
+      "naics": "335",
+      "name": "Electrical Equipment",
+      "sec232": 0,
+      "dtau_out_pp": 12.25,
+      "dtau_in_off_pp": 0.67,
+      "emp_24_k": 420.6,
+      "emp_chg_r1_pct": 1.74,
+      "emp_chg_total_pct": 5.37,
+      "ip_chg_total_pct": -2.05,
+      "ppi_chg_total_pct": 10.53
+    },
+    {
+      "naics": "336",
+      "name": "Transportation Equipment",
+      "sec232": 1,
+      "dtau_out_pp": 13.25,
+      "dtau_in_off_pp": 0.73,
+      "emp_24_k": 1787.6,
+      "emp_chg_r1_pct": -0.54,
+      "emp_chg_total_pct": 1.27,
+      "ip_chg_total_pct": 10.8,
+      "ppi_chg_total_pct": 4.25
+    },
+    {
+      "naics": "337",
+      "name": "Furniture & Related Products",
+      "sec232": 0,
+      "dtau_out_pp": 14.92,
+      "dtau_in_off_pp": 0.81,
+      "emp_24_k": 343.4,
+      "emp_chg_r1_pct": -0.44,
+      "emp_chg_total_pct": -3.44,
+      "ip_chg_total_pct": -7.84,
+      "ppi_chg_total_pct": 8.91
+    },
+    {
+      "naics": "339",
+      "name": "Miscellaneous Manufacturing",
+      "sec232": 0,
+      "dtau_out_pp": 12.71,
+      "dtau_in_off_pp": 0.39,
+      "emp_24_k": 615.9,
+      "emp_chg_r1_pct": -0.77,
+      "emp_chg_total_pct": -0.16,
+      "ip_chg_total_pct": -2.85,
+      "ppi_chg_total_pct": 6.68
+    }
+  ]
+}
